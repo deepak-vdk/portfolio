@@ -75,7 +75,7 @@ export default function Hero() {
               <Mail size={16} /> Contact Me
             </a>
             <a
-              href="#"
+              href="./resume.pdf"              target="_blank"
               className="px-6 py-3 rounded-lg border border-border bg-card text-foreground font-medium text-sm hover:bg-secondary transition-colors flex items-center gap-2"
             >
               <Download size={16} /> Resume
